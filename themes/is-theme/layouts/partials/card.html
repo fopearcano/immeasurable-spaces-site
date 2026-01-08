@@ -1,0 +1,25 @@
+<article class="card">
+  <a href="{{ .Permalink }}">
+    {{ if .Params.image }}
+    <div class="card__image">
+      <img src="{{ .Params.image }}" alt="{{ .Title }}">
+    </div>
+    {{ end }}
+    <div class="card__content">
+      <div class="card__meta">
+        {{ if .Params.sources }}
+          {{ range .Params.sources }}
+            <span class="source-tag source-tag--{{ . | urlize }}">{{ . }}</span>
+          {{ end }}
+        {{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      </div>
+      <h3 class="card__title">{{ .Title }}</h3>
+      {{ if .Description }}
+        <p class="card__excerpt">{{ .Description }}</p>
+      {{ else if .Summary }}
+        <p class="card__excerpt">{{ .Summary | truncate 120 }}</p>
+      {{ end }}
+    </div>
+  </a>
+</article>

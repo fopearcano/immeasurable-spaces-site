@@ -1,0 +1,66 @@
+baseURL = 'https://immeasurablespaces.com/'
+languageCode = 'en-us'
+title = 'Immeasurable Spaces'
+theme = 'is-theme'
+
+[params]
+  description = "Exploring the depths of science, philosophy, and literature through the lens of speculative fiction"
+  author = "Immeasurable Spaces"
+  
+  # Social links (leave empty to hide)
+  [params.social]
+    instagram = ""
+    twitter = ""
+    youtube = ""
+    telegram = ""
+    github = ""
+  
+  # Section toggles (set to false to disable)
+  [params.sections]
+    news = true
+    world_of_odysseys = true
+    tekne = true
+    solaris_ai = true
+    visual_archive = true
+
+  # Telegram integration (optional)
+  [params.telegram]
+    enabled = false
+    channel = ""
+    bot_token = ""
+
+[menu]
+  [[menu.main]]
+    name = "News"
+    url = "/news/"
+    weight = 1
+  [[menu.main]]
+    name = "World of Odysseys"
+    url = "/world-of-odysseys/"
+    weight = 2
+  [[menu.main]]
+    name = "Tekné"
+    url = "/tekne/"
+    weight = 3
+  [[menu.main]]
+    name = "Solaris.Ai"
+    url = "/solaris-ai/"
+    weight = 4
+  [[menu.main]]
+    name = "Visual Archive"
+    url = "/visual-archive/"
+    weight = 5
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  source = "sources"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]

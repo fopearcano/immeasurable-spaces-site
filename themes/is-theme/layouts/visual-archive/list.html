@@ -1,0 +1,49 @@
+{{ define "main" }}
+<header class="page-header">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}
+      <p class="page-header__subtitle">{{ . }}</p>
+    {{ end }}
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    {{ if .Params.images }}
+    <div class="gallery">
+      {{ range .Params.images }}
+      <div class="gallery__item" data-src="{{ .src }}" data-caption="{{ .caption }}">
+        <img src="{{ .src }}" alt="{{ .caption }}" loading="lazy">
+        <div class="gallery__caption">{{ .caption }}</div>
+      </div>
+      {{ end }}
+    </div>
+    {{ else }}
+    <!-- Fallback to listing child pages with images -->
+    <div class="gallery">
+      {{ range .Pages }}
+        {{ if .Params.image }}
+        <div class="gallery__item" data-src="{{ .Params.image }}" data-caption="{{ .Title }}">
+          <img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy">
+          <div class="gallery__caption">{{ .Title }}</div>
+        </div>
+        {{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+    
+    {{ if not .Params.images }}
+      {{ if not .Pages }}
+        <p class="text-center text-muted">No images yet. Check back soon!</p>
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" aria-label="Close">&times;</button>
+  <img class="lightbox__image" src="" alt="">
+</div>
+{{ end }}

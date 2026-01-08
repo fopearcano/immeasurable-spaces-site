@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Announcement on Immeasurable Spaces</title>
+    <link>http://0.0.0.0:1313/tags/announcement/</link>
+    <description>Recent content in Announcement on Immeasurable Spaces</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 08 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://0.0.0.0:1313/tags/announcement/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Welcome to Immeasurable Spaces</title>
+      <link>http://0.0.0.0:1313/news/welcome/</link>
+      <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://0.0.0.0:1313/news/welcome/</guid>
+      <description>&lt;p&gt;Welcome to the official companion site for &lt;strong&gt;Immeasurable Spaces&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;This is where we&amp;rsquo;ll explore the vast universe of ideas that inform our narrative—concepts that would weigh down the story if included directly, but deserve their own space to breathe.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-youll-find-here&#34;&gt;What you&amp;rsquo;ll find here&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;World of Odysseys&lt;/strong&gt;: Deep dives into the physics, philosophy, and literature that shape our universe&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Tekné&lt;/strong&gt;: Behind-the-scenes looks at our creative process and tools&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Solaris.Ai&lt;/strong&gt;: Explorations of artificial intelligence and consciousness&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Visual Archive&lt;/strong&gt;: Concept art and visual development&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Stay tuned for more updates as we continue building this universe.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

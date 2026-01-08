@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Science on Immeasurable Spaces</title>
+    <link>http://0.0.0.0:1313/sources/science/</link>
+    <description>Recent content in Science on Immeasurable Spaces</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 07 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://0.0.0.0:1313/sources/science/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Physics of Faster-Than-Light Travel</title>
+      <link>http://0.0.0.0:1313/world-of-odysseys/ftl-physics/</link>
+      <pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://0.0.0.0:1313/world-of-odysseys/ftl-physics/</guid>
+      <description>&lt;p&gt;One of the central challenges in hard science fiction is reconciling the desire for interstellar travel with the constraints of known physics. In &lt;em&gt;Immeasurable Spaces&lt;/em&gt;, we approach this through a careful synthesis of theoretical frameworks.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-alcubierre-metric&#34;&gt;The Alcubierre Metric&lt;/h2&gt;&#xA;&lt;p&gt;In 1994, physicist Miguel Alcubierre proposed a theoretical solution to Einstein&amp;rsquo;s field equations that would allow for apparent faster-than-light travel&amp;hellip;&lt;/p&gt;&#xA;&lt;h2 id=&#34;implications-for-the-narrative&#34;&gt;Implications for the Narrative&lt;/h2&gt;&#xA;&lt;p&gt;While the technical details remain in the background of our story, they inform every design choice—from the shape of our vessels to the social structures of a civilization capable of warping spacetime.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

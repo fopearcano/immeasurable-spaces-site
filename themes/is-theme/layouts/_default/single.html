@@ -1,0 +1,43 @@
+{{ define "main" }}
+<article class="post">
+  <div class="container container--narrow">
+    <header class="post__header">
+      <div class="post__meta">
+        {{ if .Params.sources }}
+          {{ range .Params.sources }}
+            <span class="source-tag source-tag--{{ . | urlize }}">{{ . }}</span>
+          {{ end }}
+        {{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ if .Params.author }}
+          · {{ .Params.author }}
+        {{ end }}
+      </div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}
+        <p class="page-header__subtitle">{{ . }}</p>
+      {{ end }}
+    </header>
+    
+    {{ if .Params.image }}
+    <figure class="post__featured-image">
+      <img src="{{ .Params.image }}" alt="{{ .Title }}">
+    </figure>
+    {{ end }}
+    
+    <div class="post__content">
+      {{ .Content }}
+    </div>
+    
+    {{ if .Params.tags }}
+    <footer class="post__footer">
+      <div class="post__tags">
+        {{ range .Params.tags }}
+          <a href="/tags/{{ . | urlize }}/" class="source-tag">{{ . }}</a>
+        {{ end }}
+      </div>
+    </footer>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

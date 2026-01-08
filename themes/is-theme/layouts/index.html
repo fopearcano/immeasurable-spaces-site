@@ -1,0 +1,69 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero__content">
+    <h1 class="hero__logo animate-fade-in-up">
+      Immeasurable Spaces
+    </h1>
+    <p class="hero__tagline animate-fade-in-up animate-delay-1">
+      Exploring the depths of science, philosophy, and literature through the lens of speculative fiction
+    </p>
+    <nav class="hero__nav animate-fade-in-up animate-delay-2">
+      {{ if .Site.Params.sections.news }}
+        <a href="/news/">News</a>
+      {{ end }}
+      {{ if .Site.Params.sections.world_of_odysseys }}
+        <a href="/world-of-odysseys/">World of Odysseys</a>
+      {{ end }}
+      {{ if .Site.Params.sections.tekne }}
+        <a href="/tekne/">Tekné</a>
+      {{ end }}
+      {{ if .Site.Params.sections.solaris_ai }}
+        <a href="/solaris-ai/">Solaris.Ai</a>
+      {{ end }}
+      {{ if .Site.Params.sections.visual_archive }}
+        <a href="/visual-archive/">Visual Archive</a>
+      {{ end }}
+    </nav>
+  </div>
+</section>
+
+<!-- Latest News Preview -->
+{{ if .Site.Params.sections.news }}
+{{ $news := where .Site.RegularPages "Section" "news" }}
+{{ if $news }}
+<section class="section section--bordered">
+  <div class="container">
+    <div class="section__header">
+      <h2 class="section__title">Latest News</h2>
+      <p class="section__description">Updates and announcements from Immeasurable Spaces</p>
+    </div>
+    <div class="card-grid">
+      {{ range first 3 $news }}
+        {{ partial "card.html" . }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+
+<!-- World of Odysseys Preview -->
+{{ if .Site.Params.sections.world_of_odysseys }}
+{{ $woo := where .Site.RegularPages "Section" "world-of-odysseys" }}
+{{ if $woo }}
+<section class="section section--bordered">
+  <div class="container">
+    <div class="section__header">
+      <h2 class="section__title">World of Odysseys</h2>
+      <p class="section__description">Deep dives into the science, philosophy, and literature behind the narrative</p>
+    </div>
+    <div class="card-grid">
+      {{ range first 3 $woo }}
+        {{ partial "card.html" . }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+{{ end }}

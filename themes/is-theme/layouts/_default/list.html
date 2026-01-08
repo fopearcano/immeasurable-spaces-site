@@ -1,0 +1,24 @@
+{{ define "main" }}
+<header class="page-header">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}
+      <p class="page-header__subtitle">{{ . }}</p>
+    {{ end }}
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    {{ if .Pages }}
+    <div class="card-grid">
+      {{ range .Pages.ByDate.Reverse }}
+        {{ partial "card.html" . }}
+      {{ end }}
+    </div>
+    {{ else }}
+    <p class="text-center text-muted">No posts yet. Check back soon!</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
